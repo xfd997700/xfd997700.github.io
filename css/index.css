@@ -140,6 +140,10 @@ body.modal-open {
   pointer-events: auto;
 }
 
+#main-content.interaction-lock {
+  pointer-events: none !important;
+}
+
 .glass-prewarm {
   position: fixed;
   top: 0;

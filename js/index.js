@@ -11,12 +11,14 @@ const state = {
   locked: false,
   entered: false
 };
+const MAIN_INTERACTION_LOCK_MS = 420;
 
 const siteBrandTypingState = {
   timer: null,
   holdMs: 2600
 };
 let glassPrewarmNode = null;
+let mainInteractionUnlockTimer = null;
 const terminalAsciiState = {
   enabled: false,
   container: null,
@@ -581,10 +583,23 @@ function resetTerminal() {
   terminalMessage.textContent = "";
 }
 
+function lockMainInteractionTemporarily() {
+  if (!mainContent) return;
+  mainContent.classList.add("interaction-lock");
+  if (mainInteractionUnlockTimer) {
+    clearTimeout(mainInteractionUnlockTimer);
+  }
+  mainInteractionUnlockTimer = setTimeout(() => {
+    mainInteractionUnlockTimer = null;
+    mainContent.classList.remove("interaction-lock");
+  }, MAIN_INTERACTION_LOCK_MS);
+}
+
 function enterMain() {
   if (state.entered) return;
   state.entered = true;
   stopTerminalAsciiAnimation();
+  lockMainInteractionTemporarily();
   requestAnimationFrame(() => {
     mainContent.classList.add("visible");
     if (terminalScreen) {
@@ -659,6 +674,11 @@ function handleTerminalPointer(event) {
   if (state.entered || state.locked) return;
   if (event && event.pointerType && event.pointerType !== "touch" && event.pointerType !== "pen") {
     return;
+  }
+  if (event) {
+    if (typeof event.preventDefault === "function") event.preventDefault();
+    if (typeof event.stopPropagation === "function") event.stopPropagation();
+    if (typeof event.stopImmediatePropagation === "function") event.stopImmediatePropagation();
   }
   enterMain();
 }
@@ -1238,7 +1258,7 @@ async function init() {
   ensureGlassPrewarm();
   if (terminalScreen) {
     terminalScreen.addEventListener("pointerdown", handleTerminalPointer);
-    terminalScreen.addEventListener("touchstart", handleTerminalPointer, { passive: true });
+    terminalScreen.addEventListener("touchstart", handleTerminalPointer, { passive: false });
   }
   if (window.EggFeature && typeof window.EggFeature.preload === "function") {
     window.EggFeature.preload().catch((error) => {
