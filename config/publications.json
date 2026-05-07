@@ -15,6 +15,20 @@
     "graph_abs": ""
   },
   "publications": {
+    "xufanding2026glass2": {
+      "doi": "10.1016/j.jmb.2026.169758",
+      "title": "GLASS2: An Updated Database for Comprehensive Experimentally Validated GPCR-ligand Associations",
+      "authors": "Fanding Xu, Xinzhe Zheng, Wenkang Wang, Hao Lu, Zhiwei Yang, Deyu Meng, Jiangang Long, Yang Zhang",
+      "year": "2026",
+      "month": "3",
+      "day": "16",
+      "journal": "Journal of Molecular Biology",
+      "volume": "n",
+      "issue": "n",
+      "page": "169758",
+      "graph_abs": "imgs/publications/glass2.png",
+      "abs": "G protein-coupled receptors (GPCRs) represent one of the most important drug target families, yet comprehensive and standardized GPCR-ligand interaction data remain fragmented across multiple resources. Here, we present GLASS2, a substantially expanded and methodologically enhanced database of GPCR-ligand associations. By integrating data from major pharmacological databases with a large language model (LLM) powered text-mining pipeline applied to PubMed literature, GLASS2 delivers a 72% increase in total associations over its predecessor, encompassing 1,715 receptors and 450,736 ligands across more than one million unique interactions. Critically, GLASS2 provides task-ready classification and regression datasets with clearly defined positive and negative samples, directly supporting AI-driven drug discovery applications. The database is freely accessible through an intuitive web portal at https://zhanggroup.org/GLASS/, offering seamless navigation, structure-based search, and integration with GPCR structural resources."
+    },
     "xufanding2024mespool": {
       "doi": "10.1093/bib/bbad423",
       "title": "MESPool: Molecular Edge Shrinkage Pooling for hierarchical molecular representation learning and property prediction",
