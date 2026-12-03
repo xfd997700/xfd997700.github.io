@@ -15,6 +15,20 @@
     "graph_abs": ""
   },
   "publications": {
+    "xufanding2026unibiomap": {
+      "doi": "",
+      "title": "UniBioMap: a confidence-aware biomedical knowledge graph linking chemical space to biological mechanisms",
+      "authors": "Fanding Xu, Wenkang Wang, Sirui Wu, Zhiwei Yang, Wu Su, Xinzhe Zheng, Yuang Wei, Lizhuo Wang, Le Shi, Deyu Meng, Jiangang Long, Yang Zhang",
+      "year": "2026",
+      "month": "",
+      "day": "",
+      "journal": "Nature Communications",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "graph_abs": "imgs/publications/unibiomap.png",
+      "abs": "The rapid expansion of biomedical data across heterogeneous databases creates unprecedented opportunities for integrative analysis, yet fragmentation and inconsistent identifiers remain major barriers to mechanistic interpretation and hypothesis generation. We present UniBioMap, an open-source, AI-ready knowledge graph that integrates over 30 biomedical databases through identifier normalization and ontology alignment. UniBioMap connects six major entity types with 21 million curated relations across 38 relation types, extending coverage beyond traditional drug-centered graphs to broader chemical space. To enable confidence-calibrated prioritization and expand graph coverage, we implemented a graph refinement and completion framework that assigns calibrated scores to observed edges and predicts 27 million high-confidence relations. UniBioMap further supports interactive exploration of direct and indirect associations across proteins, compounds, diseases, pathways, phenotypes, and Gene Ontology terms. By linking chemical space to biological mechanisms in a scalable and queryable framework, UniBioMap provides a practical foundation for target identification, pathway analysis, and data-driven biomedical discovery."
+    },
     "xufanding2026glass2": {
       "doi": "10.1016/j.jmb.2026.169758",
       "title": "GLASS2: An Updated Database for Comprehensive Experimentally Validated GPCR-ligand Associations",
