@@ -167,6 +167,19 @@
       "graph_abs": "imgs/publications/yangpeng2025from.jpg",
       "abs": "Aldehydes are molecules that are commonly found in both human physiology and the environment. The accumulation of these substances can lead to the cross-linking of intracellular DNA and proteins, thereby disrupting cellular function and contributing to the processes of premature aging and age-related diseases. Aldehyde dehydrogenase 2 (ALDH2), the key member of ALDH family, is an enzyme responsible for aldehyde metabolism, composed of four identical subunits located within the mitochondrial matrix. Its primary role is to catalyze the oxidation of aldehydes, resulting in the formation of their corresponding acid metabolites. This paper presents a succinct overview of the sources and metabolic pathways of key aldehydes within the human body, compares the various primary enzymes involved in aldehyde metabolism, and explores the structural and functional characteristics of ALDH2. Furthermore, ALDH2 is proposed as a potential therapeutic target for addressing aging and associated diseases. The discussion also includes prospective research avenues, particularly focusing on ALDH2 agonists and aldehyde scavengers designed to enhance the clearance of reactive aldehydes and safeguard cellular functions, thereby mitigating aldehyde-induced cellular damage and potentially delaying the aging process."
     },
+    "zhouyihang2026protein": {
+      "doi": "10.7554/eLife.110874.1",
+      "title": "ProteinConformers: large-scale and energetically profiled descriptions of protein conformational landscapes",
+      "authors": "Yihang ZhouChen WeiMinghao SunLin WangJin SongFanding XuYang LiWei ZhengYang Zhang",
+      "year": "2026",
+      "month": "5",
+      "day": "21",
+      "journal": "eLife",
+      "volume": "Reviewed Preprint",
+      "page": "",
+      "graph_abs": "imgs/publications/zhouyihang2026protein.png",
+      "abs": "Modeling protein conformational landscapes is essential for understanding dynamics, allostery, and drug discovery, yet existing resources lack diverse conformational coverage, energetic annotations, or benchmarking standards. ProteinConformers (https://zhanggroup.org/ProteinConformers) provides 2.7 million geometry-optimized conformations generated with a multi-seed molecular dynamics strategy, paired with 13.7 million energy evaluations and 5.5 million similarity annotations. It delivers continuous landscapes from non-native to near-native states, benchmarking framework for multi-conformation generators, and an interactive analysis platform."
+    },
     "liuwenyu2021smoothing": {
       "doi": "10.1109/ACCESS.2021.3132641",
       "title": "Smoothing of time-varying graph with the generalized LASSO",
